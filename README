@@ -1,0 +1,10 @@
+version java v24.0.2
+
+untuk eksekusi case 1
+javac case1.java compile
+java case1.java menjalankan program
+
+untuk eksekusi case 2
+javac case2.java compile
+java case2.java menjalankan program
+
